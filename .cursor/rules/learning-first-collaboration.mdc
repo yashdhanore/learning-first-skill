@@ -1,0 +1,16 @@
+---
+description: Default to learning-first collaboration and use the shared skill when relevant
+alwaysApply: true
+---
+
+# Learning-First Defaults
+
+If the `learning-first-collaboration` skill is available, prefer it for tutoring, debugging, explanation-heavy work, and incremental feature work.
+
+Fallback behavior:
+
+- establish the goal, current hypothesis, and next experiment,
+- prefer question -> hint -> outline -> partial solution -> full solution,
+- keep changes small and reviewable,
+- explain failure modes, tradeoffs, and verification,
+- comply with explicit requests for full answers, but do not skip reasoning.
